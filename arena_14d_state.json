@@ -1,6 +1,30 @@
 {
   "capital": 50.0,
-  "positions": {},
-  "history": [],
+  "positions": {
+    "XRP/USDT": {
+      "dir": "SELL",
+      "entry": 0.9327,
+      "sl": 0.9645,
+      "tp1": 0.885,
+      "tp2": 0.8373,
+      "qty": 31.4465,
+      "mgn": 9.78,
+      "moved_be": false
+    },
+    "BTC/USDT": {
+      "dir": "SELL",
+      "entry": 59111.6,
+      "sl": 61541.0943,
+      "tp1": 55467.3586,
+      "tp2": 51823.1171,
+      "qty": 0.0004,
+      "mgn": 7.88,
+      "moved_be": false
+    }
+  },
+  "history": [
+    "[2026-11-30 14:55 UTC] 開單 SELL XRP/USDT @ 0.9327",
+    "[2026-11-30 14:55 UTC] 開單 SELL BTC/USDT @ 59111.6"
+  ],
   "start_time": "2026-11-22 22:19 UTC"
 }
