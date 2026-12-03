@@ -1,22 +1,23 @@
 {
   "model_name": "System-B (10-Coin Arena Pro)",
-  "capital": 50.0,
-  "current_price": 55929.3,
-  "last_updated": "2026-12-03 09:00 UTC",
+  "capital": 51.46,
+  "current_price": 52995.2,
+  "last_updated": "2026-12-03 10:00 UTC",
   "news_safe": true,
   "news_msg": "宏觀與鏈上新聞安全",
   "regime": "熊市 (Bear)",
   "last_signal": "WAIT",
   "plan_dir": "SHORT",
-  "entry_price": 55929.3,
-  "sl_price": 60701.4943,
-  "tp1_price": 48771.0086,
-  "tp2_price": 41612.7171,
-  "qty": 0.0002,
-  "margin_used": 3.73,
+  "entry_price": 52995.2,
+  "sl_price": 61143.4486,
+  "tp1_price": 40772.8271,
+  "tp2_price": 28550.4542,
+  "qty": 0.0001,
+  "margin_used": 1.77,
   "recommendations": [
-    "14天競賽當前淨值：$50.00 U (初始 50U) | 持倉數：2/2",
-    "[2026-11-30 14:55 UTC] 開單 SELL XRP/USDT @ 0.9327",
-    "[2026-11-30 14:55 UTC] 開單 SELL BTC/USDT @ 59111.6"
+    "14天競賽當前淨值：$51.46 U (初始 50U) | 持倉數：2/2",
+    "[2026-11-30 14:55 UTC] 開單 SELL BTC/USDT @ 59111.6",
+    "[2026-12-03 10:00 UTC] BTC/USDT 命中 TP1 半倉落袋 +0.72 U",
+    "[2026-12-03 10:00 UTC] XRP/USDT 命中 TP1 半倉落袋 +0.74 U"
   ]
 }
