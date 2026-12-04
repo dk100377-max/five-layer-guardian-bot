@@ -1,23 +1,13 @@
 {
-  "capital": 52.91,
-  "positions": {
-    "XRP/USDT": {
-      "dir": "SELL",
-      "entry": 0.9327,
-      "sl": 0.9327,
-      "tp1": 0.885,
-      "tp2": 0.8373,
-      "qty": 15.72325,
-      "mgn": 9.78,
-      "moved_be": true
-    }
-  },
+  "capital": 54.4,
+  "positions": {},
   "history": [
     "[2026-11-30 14:55 UTC] 開單 SELL XRP/USDT @ 0.9327",
     "[2026-11-30 14:55 UTC] 開單 SELL BTC/USDT @ 59111.6",
     "[2026-12-03 10:00 UTC] BTC/USDT 命中 TP1 半倉落袋 +0.72 U",
     "[2026-12-03 10:00 UTC] XRP/USDT 命中 TP1 半倉落袋 +0.74 U",
-    "[2026-12-03 13:00 UTC] BTC/USDT 命中 1:3 止盈大賺 +1.45 U"
+    "[2026-12-03 13:00 UTC] BTC/USDT 命中 1:3 止盈大賺 +1.45 U",
+    "[2026-12-04 06:00 UTC] XRP/USDT 命中 1:3 止盈大賺 +1.49 U"
   ],
   "start_time": "2026-11-22 22:19 UTC"
 }
