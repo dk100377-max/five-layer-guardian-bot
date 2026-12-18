@@ -1,23 +1,23 @@
 {
   "model_name": "System-B (10-Coin Arena Pro)",
-  "capital": 55.2,
-  "current_price": 44901.2,
-  "last_updated": "2026-12-18 15:00 UTC",
+  "capital": 54.07,
+  "current_price": 45392.6,
+  "last_updated": "2026-12-18 16:00 UTC",
   "news_safe": true,
   "news_msg": "宏觀與鏈上新聞安全",
   "regime": "熊市 (Bear)",
   "last_signal": "WAIT",
   "plan_dir": "SHORT",
-  "entry_price": 44901.2,
-  "sl_price": 46306.64,
-  "tp1_price": 42793.04,
-  "tp2_price": 40684.88,
-  "qty": 0.0008,
-  "margin_used": 11.97,
+  "entry_price": 45392.6,
+  "sl_price": 46273.36,
+  "tp1_price": 44071.46,
+  "tp2_price": 42750.32,
+  "qty": 0.0012,
+  "margin_used": 18.16,
   "recommendations": [
-    "14天競賽當前淨值：$55.20 U (初始 50U) | 持倉數：2/2",
-    "[2026-12-07 10:57 UTC] 開單 SELL BNB/USDT @ 458.0",
+    "14天競賽當前淨值：$54.07 U (初始 50U) | 持倉數：1/2",
     "[2026-12-15 06:00 UTC] BNB/USDT 命中 TP1 半倉落袋 +0.80 U",
-    "[2026-12-18 13:38 UTC] 開單 SELL DOGE/USDT @ 0.04541"
+    "[2026-12-18 13:38 UTC] 開單 SELL DOGE/USDT @ 0.04541",
+    "[2026-12-18 16:00 UTC] DOGE/USDT 觸發保護平倉 -1.13 U"
   ]
 }
