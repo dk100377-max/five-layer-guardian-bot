@@ -10,6 +10,16 @@
       "qty": 0.02835,
       "mgn": 8.66,
       "moved_be": true
+    },
+    "LINK/USDT": {
+      "dir": "SELL",
+      "entry": 7.552,
+      "sl": 7.8707,
+      "tp1": 7.0739,
+      "tp2": 6.5959,
+      "qty": 3.3888,
+      "mgn": 8.53,
+      "moved_be": false
     }
   },
   "history": [
@@ -22,7 +32,8 @@
     "[2026-12-07 10:57 UTC] 開單 SELL BNB/USDT @ 458.0",
     "[2026-12-15 06:00 UTC] BNB/USDT 命中 TP1 半倉落袋 +0.80 U",
     "[2026-12-18 13:38 UTC] 開單 SELL DOGE/USDT @ 0.04541",
-    "[2026-12-18 16:00 UTC] DOGE/USDT 觸發保護平倉 -1.13 U"
+    "[2026-12-18 16:00 UTC] DOGE/USDT 觸發保護平倉 -1.13 U",
+    "[2026-12-22 05:28 UTC] 開單 SELL LINK/USDT @ 7.552"
   ],
   "start_time": "2026-11-22 22:19 UTC"
 }
