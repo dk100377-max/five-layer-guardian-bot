@@ -1,23 +1,23 @@
 {
   "model_name": "System-B (10-Coin Arena Pro)",
-  "capital": 54.07,
-  "current_price": 46977.3,
-  "last_updated": "2026-12-22 21:00 UTC",
+  "capital": 52.95,
+  "current_price": 48030.0,
+  "last_updated": "2026-12-22 22:00 UTC",
   "news_safe": true,
   "news_msg": "宏觀與鏈上新聞安全",
   "regime": "震盪市 (Range)",
   "last_signal": "WAIT",
   "plan_dir": "SHORT",
-  "entry_price": 46977.3,
-  "sl_price": 47873.3086,
-  "tp1_price": 45633.2871,
-  "tp2_price": 44289.2742,
-  "qty": 0.0012,
-  "margin_used": 18.79,
+  "entry_price": 48030.0,
+  "sl_price": 49080.02,
+  "tp1_price": 46454.97,
+  "tp2_price": 44879.94,
+  "qty": 0.001,
+  "margin_used": 16.01,
   "recommendations": [
-    "14天競賽當前淨值：$54.07 U (初始 50U) | 持倉數：2/2",
-    "[2026-12-18 13:38 UTC] 開單 SELL DOGE/USDT @ 0.04541",
-    "[2026-12-18 16:00 UTC] DOGE/USDT 觸發保護平倉 -1.13 U",
-    "[2026-12-22 05:28 UTC] 開單 SELL LINK/USDT @ 7.552"
+    "14天競賽當前淨值：$52.95 U (初始 50U) | 持倉數：0/2",
+    "[2026-12-22 05:28 UTC] 開單 SELL LINK/USDT @ 7.552",
+    "[2026-12-22 22:00 UTC] BNB/USDT 觸發保護平倉 -0.01 U",
+    "[2026-12-22 22:00 UTC] LINK/USDT 觸發保護平倉 -1.11 U"
   ]
 }
