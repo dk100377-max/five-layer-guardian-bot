@@ -1,23 +1,23 @@
 {
   "model_name": "System-B (10-Coin Arena Pro)",
   "capital": 52.95,
-  "current_price": 49586.0,
-  "last_updated": "2026-12-27 23:00 UTC",
+  "current_price": 5.685,
+  "last_updated": "2026-12-27 23:28 UTC",
   "news_safe": true,
   "news_msg": "宏觀與鏈上新聞安全",
-  "regime": "震盪市 (Range)",
-  "last_signal": "WAIT",
+  "regime": "熊市 (Bear)",
+  "last_signal": "SELL",
   "plan_dir": "SHORT",
-  "entry_price": 49586.0,
-  "sl_price": 51063.7371,
-  "tp1_price": 47369.3944,
-  "tp2_price": 45152.7887,
-  "qty": 0.0007,
-  "margin_used": 11.57,
+  "entry_price": 5.685,
+  "sl_price": 5.9263,
+  "tp1_price": 5.323,
+  "tp2_price": 4.9611,
+  "qty": 4.3929,
+  "margin_used": 8.32,
   "recommendations": [
-    "14天競賽當前淨值：$52.95 U (初始 50U) | 持倉數：0/2",
-    "[2026-12-22 05:28 UTC] 開單 SELL LINK/USDT @ 7.552",
+    "14天競賽當前淨值：$52.95 U (初始 50U) | 持倉數：1/2",
     "[2026-12-22 22:00 UTC] BNB/USDT 觸發保護平倉 -0.01 U",
-    "[2026-12-22 22:00 UTC] LINK/USDT 觸發保護平倉 -1.11 U"
+    "[2026-12-22 22:00 UTC] LINK/USDT 觸發保護平倉 -1.11 U",
+    "[2026-12-27 23:28 UTC] 開單 SELL AVAX/USDT @ 5.685"
   ]
 }
