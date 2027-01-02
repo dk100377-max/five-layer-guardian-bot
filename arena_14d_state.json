@@ -1,15 +1,15 @@
 {
-  "capital": 52.95,
+  "capital": 53.73,
   "positions": {
     "AVAX/USDT": {
       "dir": "SELL",
       "entry": 5.685,
-      "sl": 5.9263,
+      "sl": 5.685,
       "tp1": 5.323,
       "tp2": 4.9611,
-      "qty": 4.3929,
+      "qty": 2.19645,
       "mgn": 8.32,
-      "moved_be": false
+      "moved_be": true
     }
   },
   "history": [
@@ -26,7 +26,8 @@
     "[2026-12-22 05:28 UTC] 開單 SELL LINK/USDT @ 7.552",
     "[2026-12-22 22:00 UTC] BNB/USDT 觸發保護平倉 -0.01 U",
     "[2026-12-22 22:00 UTC] LINK/USDT 觸發保護平倉 -1.11 U",
-    "[2026-12-27 23:28 UTC] 開單 SELL AVAX/USDT @ 5.685"
+    "[2026-12-27 23:28 UTC] 開單 SELL AVAX/USDT @ 5.685",
+    "[2027-01-02 00:27 UTC] AVAX/USDT 命中 TP1 半倉落袋 +0.78 U"
   ],
   "start_time": "2026-11-22 22:19 UTC"
 }
